@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* theme variables for convenience */
+:root{
+  --bg: #edf2ff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --brand: #7C3AED;
+  --coral: #FF6B4A;
+  --mint: #2DD4BF;
+}
+
+html,body,#root { height:100% }
+
+body {
+  @apply bg-[var(--bg)] text-slate-900 antialiased;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Header background accent */
+.header-accent {
+  background: linear-gradient(90deg, rgba(124,58,237,0.06), rgba(45,212,191,0.02));
+}
+
+/* input focus ring using brand */
+.input-focus:focus {
+  @apply ring-2 ring-offset-1 outline-none;
+  box-shadow: 0 6px 18px rgba(124,58,237,0.06);
+}
+
+/* new subtle card style */
+.card {
+  background: var(--card);
+  border-radius: 0.75rem;
+  box-shadow: 0 14px 40px rgba(15,23,42,0.04);
+}
+
+/* modern small badge */
+.badge {
+  @apply inline-flex items-center justify-center text-xs font-medium rounded-full px-2 py-0.5;
+}
